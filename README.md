@@ -2,7 +2,7 @@
 
 Owns order data; validates each order's `userId` against user-service over HTTP.
 Independent repo, consumed as a submodule by the
-[`AISLCTesting`](https://github.com/arfamujahid12/AISLCTesting) workspace.
+[`AISLCTesting`](https://github.com/ArfaMujahid/AISLCTesting) workspace.
 
 ```bash
 USER_SERVICE_URL=http://localhost:8081 npm start   # -> http://localhost:8082
